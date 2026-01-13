@@ -1,4 +1,4 @@
-import { Component, ElementRef, ViewChild } from '@angular/core';
+import { Component, ElementRef, ViewChild, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { IonContent, IonButton, IonIcon } from '@ionic/angular/standalone';
@@ -12,12 +12,19 @@ import { arrowDownOutline, arrowUpOutline } from 'ionicons/icons';
   templateUrl: './onboarding.component.html',
   styleUrls: ['./onboarding.component.css']
 })
-export class OnboardingComponent {
+export class OnboardingComponent implements OnInit {
   @ViewChild('slides') slides!: ElementRef;
   isLastSlide = false;
 
   constructor(private router: Router) {
     addIcons({ arrowDownOutline, arrowUpOutline });
+  }
+
+  ngOnInit() {
+    // Ensure we start at the top
+    if (this.slides?.nativeElement) {
+      this.slides.nativeElement.scrollTop = 0;
+    }
   }
 
   nextSlide() {

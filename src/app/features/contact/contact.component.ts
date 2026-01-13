@@ -19,7 +19,7 @@ export class ContactComponent {
 
   async copyEmail() {
     await Clipboard.write({
-      string: 'hello@skullrender.com'
+      string: 'skullrender.tech@gmail.com'
     });
     const toast = await this.toastCtrl.create({
       message: 'Correo copiado al portapapeles',
