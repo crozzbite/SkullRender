@@ -1,14 +1,14 @@
 import { Component, ElementRef, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
-import { IonicModule } from '@ionic/angular';
+import { IonContent, IonButton, IonIcon } from '@ionic/angular/standalone';
 import { addIcons } from 'ionicons';
 import { arrowDownOutline, arrowUpOutline } from 'ionicons/icons';
 
 @Component({
   selector: 'app-onboarding',
   standalone: true,
-  imports: [CommonModule, IonicModule],
+  imports: [CommonModule, IonContent, IonButton, IonIcon],
   templateUrl: './onboarding.component.html',
   styleUrls: ['./onboarding.component.css']
 })

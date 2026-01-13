@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IonicModule, ToastController } from '@ionic/angular';
+import { IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonList, IonItem, IonLabel, IonInput, IonSelect, IonSelectOption, IonTextarea, IonDatetime, IonButton, IonIcon, ToastController } from '@ionic/angular/standalone';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { LeadService } from '../../core/services/lead.service';
@@ -10,7 +10,7 @@ import { arrowBackOutline, sendOutline } from 'ionicons/icons';
 @Component({
   selector: 'app-quote',
   standalone: true,
-  imports: [CommonModule, IonicModule, ReactiveFormsModule],
+  imports: [CommonModule, ReactiveFormsModule, IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonList, IonItem, IonLabel, IonInput, IonSelect, IonSelectOption, IonTextarea, IonDatetime, IonButton, IonIcon],
   templateUrl: './quote.component.html',
   styleUrls: ['./quote.component.css']
 })
