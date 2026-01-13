@@ -1,0 +1,29 @@
+﻿.quote-bg { --background: transparent; }
+.form-container { padding: 1.5rem; max-width: 600px; margin: 0 auto; }
+
+.header-text { margin-bottom: 2rem; }
+h2 { font-size: 1.8rem; font-weight: 800; color: white; margin-bottom: 0.5rem; }
+p { color: #a0a0a0; }
+
+.custom-input {
+  --background: #1e1e1e;
+  --color: white;
+  --placeholder-color: #666;
+  --border-color: #333;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #333;
+}
+
+ion-label {
+  color: var(--ion-color-primary) !important;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.submit-btn {
+  margin-top: 2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  --border-radius: 4px;
+}

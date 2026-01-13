@@ -1,0 +1,163 @@
+﻿.home-bg {
+  --background: transparent;
+}
+
+/* Hero */
+.hero-section {
+  padding: 3rem 1.5rem 2rem;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(18,18,18,0) 0%, #1a1a1a 100%);
+}
+
+.hero-logo {
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+.highlight {
+  color: var(--ion-color-primary);
+}
+
+.tagline {
+  color: #a0a0a0;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(0, 255, 0, 0.1);
+  color: #4ade80;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  margin-top: 1.5rem;
+  border: 1px solid rgba(74, 222, 128, 0.2);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background: #4ade80;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+/* Grid */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.menu-card {
+  margin: 0;
+  padding: 1.5rem;
+  text-align: center;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 12px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.menu-card:active {
+  transform: scale(0.98);
+  border-color: var(--ion-color-primary);
+}
+
+.card-icon {
+  font-size: 2rem;
+  color: var(--ion-color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.highlight-card {
+  border-color: var(--ion-color-primary);
+  background: rgba(255, 0, 0, 0.05);
+}
+
+.highlight-card h3 {
+  color: var(--ion-color-primary);
+}
+
+h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Section */
+.section {
+  padding: 2rem 1.5rem;
+}
+
+.section-header {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0;
+  color: #ffffff;
+}
+
+.divider {
+  width: 40px;
+  height: 3px;
+  background: var(--ion-color-primary);
+  margin-top: 0.5rem;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.step {
+  display: flex;
+  gap: 1rem;
+}
+
+.step-number {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #333;
+  line-height: 1;
+}
+
+.step-content h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.step-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #a0a0a0;
+}
+
+.spacer {
+  height: 80px;
+}
+
+/* Footer */
+.sticky-footer {
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.5);
+}
+
+.footer-cta {
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+  height: 60px;
+  --border-radius: 0;
+}

@@ -1,0 +1,32 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-title>{{ service.title }}</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="close()">
+        <ion-icon name="close-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+<ion-content class="modal-bg ion-padding">
+  <div class="modal-content">
+    <div class="icon-wrapper">
+      <ion-icon [name]="service.icon" class="modal-icon"></ion-icon>
+    </div>
+    <p class="full-desc">{{ service.fullDesc }}</p>
+
+    <h3>Entregables</h3>
+    <ion-list class="deliverables-list">
+      <ion-item *ngFor="let item of service.deliverables" color="dark" lines="none">
+        <ion-icon name="checkmark-circle-outline" slot="start" color="primary"></ion-icon>
+        <ion-label class="wrap-text">{{ item }}</ion-label>
+      </ion-item>
+    </ion-list>
+
+    <div class="actions">
+      <ion-button expand="block" color="primary" (click)="quoteService()">
+        COTIZAR ESTE SERVICIO
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

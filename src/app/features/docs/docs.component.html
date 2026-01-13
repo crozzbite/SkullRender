@@ -1,0 +1,14 @@
+﻿<div class="content-wrapper">
+  <h1>SkullRender Documentation</h1>
+  <p>Analyze the project requirements from the documents below:</p>
+  <div class="pdf-container">
+    <div *ngFor="let category of pdfCategories" class="category">
+      <h2>{{ category.name }}</h2>
+      <ul>
+        <li *ngFor="let file of category.files">
+          <a [href]="file" target="_blank">{{ getFileName(file) }}</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>

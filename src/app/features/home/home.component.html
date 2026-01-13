@@ -1,0 +1,87 @@
+﻿<ion-content [fullscreen]="true" class="home-bg">
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <div class="hero-content">
+      <img src="/skull_logo_white.svg" alt="SkullRender" class="hero-logo" />
+      <p class="tagline">"Generamos tu idea desde los huesos."</p>
+      <div class="status-badge">
+        <span class="dot"></span> Disponible para nuevos proyectos
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Actions Grid -->
+  <div class="grid-container">
+    <ion-card class="menu-card" (click)="navigateTo('/services')">
+      <ion-icon name="layers-outline" class="card-icon"></ion-icon>
+      <h3>Servicios</h3>
+    </ion-card>
+    
+    <ion-card class="menu-card" (click)="navigateTo('/portfolio')">
+      <ion-icon name="images-outline" class="card-icon"></ion-icon>
+      <h3>Portafolio</h3>
+    </ion-card>
+
+    <ion-card class="menu-card highlight-card" (click)="navigateTo('/quote')">
+      <ion-icon name="document-text-outline" class="card-icon"></ion-icon>
+      <h3>Cotizar</h3>
+    </ion-card>
+
+    <ion-card class="menu-card" (click)="navigateTo('/contact')">
+      <ion-icon name="mail-outline" class="card-icon"></ion-icon>
+      <h3>Contacto</h3>
+    </ion-card>
+  </div>
+
+  <!-- How We Work -->
+  <div class="section how-it-works">
+    <div class="section-header">
+      <h2>Cómo Trabajamos</h2>
+      <div class="divider"></div>
+    </div>
+    
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h4>Planning</h4>
+          <p>Definimos el alcance y los sprints contigo.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h4>Diseño + Estructura</h4>
+          <p>Creamos los "huesos" del proyecto.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h4>Desarrollo Ágil</h4>
+          <p>Construimos con código limpio y escalable.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">04</div>
+        <div class="step-content">
+          <h4>Entrega</h4>
+          <p>Producto final con identidad propia.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Space -->
+  <div class="spacer"></div>
+
+</ion-content>
+
+<!-- Sticky CTA -->
+<ion-footer class="sticky-footer">
+  <ion-toolbar color="dark">
+    <ion-button expand="full" color="primary" class="footer-cta" (click)="navigateTo('/quote')">
+      INICIAR PROYECTO <ion-icon name="arrow-forward-outline" slot="end"></ion-icon>
+    </ion-button>
+  </ion-toolbar>
+</ion-footer>

@@ -1,0 +1,69 @@
+﻿<ion-header>
+  <ion-toolbar color="dark">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Iniciar Proyecto</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="quote-bg">
+  <div class="form-container">
+    
+    <div class="header-text">
+      <h2>Hablemos de tu idea</h2>
+      <p>CuÃ©ntanos los detalles esenciales para darte un estimado inicial.</p>
+    </div>
+
+    <form [formGroup]="quoteForm" (ngSubmit)="submit()">
+      
+      <ion-item class="custom-input">
+        <ion-label position="stacked">Nombre Completo</ion-label>
+        <ion-input formControlName="name" placeholder="Tu nombre"></ion-input>
+      </ion-item>
+
+      <ion-item class="custom-input">
+        <ion-label position="stacked">Correo ElectrÃ³nico</ion-label>
+        <ion-input formControlName="email" type="email" placeholder="ejemplo@correo.com"></ion-input>
+      </ion-item>
+
+      <ion-item class="custom-input">
+        <ion-label position="stacked">Tipo de Proyecto</ion-label>
+        <ion-select formControlName="type" placeholder="Selecciona uno">
+          <ion-select-option value="Desarrollo Web">Desarrollo Web</ion-select-option>
+          <ion-select-option value="App MÃ³vil">App MÃ³vil</ion-select-option>
+          <ion-select-option value="Branding">Branding</ion-select-option>
+          <ion-select-option value="IntegraciÃ³n IA">IntegraciÃ³n IA</ion-select-option>
+          <ion-select-option value="ConsultorÃ­a">ConsultorÃ­a</ion-select-option>
+          <ion-select-option value="Otro">Otro</ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <ion-item class="custom-input">
+        <ion-label position="stacked">Presupuesto Estimado (MXN)</ion-label>
+        <ion-select formControlName="budget" placeholder="Rango aproximado">
+          <ion-select-option value="< 50k">Menos de $50k</ion-select-option>
+          <ion-select-option value="50k - 100k">$50k - $100k</ion-select-option>
+          <ion-select-option value="100k - 200k">$100k - $200k</ion-select-option>
+          <ion-select-option value="> 200k">MÃ¡s de $200k</ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <ion-item class="custom-input">
+        <ion-label position="stacked">Fecha Ideal de Inicio</ion-label>
+        <ion-input formControlName="date" type="date"></ion-input>
+      </ion-item>
+
+      <ion-item class="custom-input">
+        <ion-label position="stacked">Mensaje / Detalles</ion-label>
+        <ion-textarea formControlName="message" rows="4" placeholder="Describe brevemente tu idea..."></ion-textarea>
+      </ion-item>
+
+      <ion-button expand="block" type="submit" class="submit-btn" [disabled]="quoteForm.invalid">
+        ENVIAR SOLICITUD <ion-icon name="send-outline" slot="end"></ion-icon>
+      </ion-button>
+
+    </form>
+
+  </div>
+</ion-content>

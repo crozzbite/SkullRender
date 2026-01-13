@@ -1,0 +1,19 @@
+﻿.content-wrapper {
+  padding: 2rem;
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+.pdf-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.category {
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #333;
+}
+h2 { color: #bb86fc; }
+a { color: #03dac6; text-decoration: none; display: block; overflow: hidden; text-overflow: ellipsis; }

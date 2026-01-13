@@ -1,0 +1,44 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home" icon="arrow-back-outline"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Portafolio</ion-title>
+  </ion-toolbar>
+  <ion-toolbar color="dark">
+    <ion-segment [value]="filter()" (ionChange)="setFilter($event)" scrollable>
+      <ion-segment-button value="All">
+        <ion-label>Todos</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="Web">
+        <ion-label>Web</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="Mobile">
+        <ion-label>Mobile</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="Branding">
+        <ion-label>Branding</ion-label>
+      </ion-segment-button>
+    </ion-segment>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="portfolio-bg">
+  <div class="grid-container">
+    
+    <div *ngFor="let item of filteredItems()" class="portfolio-card fade-in">
+      <div class="card-image-placeholder">
+        <span>{{ item.category }}</span>
+      </div>
+      <div class="card-details">
+        <span class="category-tag">{{ item.category }}</span>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+        <div class="tech-stack">
+          <span *ngFor="let tech of item.technologies" class="tech-chip">{{ tech }}</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</ion-content>

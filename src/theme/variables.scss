@@ -1,0 +1,54 @@
+/* SkullRender Theme - Bones + Brain */
+/* Dark Mode Default */
+
+:root {
+    /* Core Brand Colors */
+    --ion-color-primary: #ff0000;
+    --ion-color-primary-rgb: 255, 0, 0;
+    --ion-color-primary-contrast: #ffffff;
+    --ion-color-primary-contrast-rgb: 255, 255, 255;
+    --ion-color-primary-shade: #e00000;
+    --ion-color-primary-tint: #ff1a1a;
+
+    --ion-color-secondary: #000000;
+    --ion-color-secondary-rgb: 0, 0, 0;
+
+    --ion-color-tertiary: #ffffff;
+    --ion-color-tertiary-rgb: 255, 255, 255;
+
+    --ion-color-dark: #121212;
+    --ion-color-dark-rgb: 18, 18, 18;
+    --ion-color-dark-contrast: #ffffff;
+    --ion-color-dark-contrast-rgb: 255, 255, 255;
+    --ion-color-dark-shade: #101010;
+    --ion-color-dark-tint: #2a2a2a;
+
+    --ion-color-medium: #92949c;
+    --ion-color-medium-rgb: 146, 148, 156;
+    --ion-color-medium-contrast: #000000;
+    --ion-color-medium-contrast-rgb: 0, 0, 0;
+    --ion-color-medium-shade: #808289;
+    --ion-color-medium-tint: #9d9fa6;
+
+    --ion-color-light: #f4f5f8;
+    --ion-color-light-rgb: 244, 245, 248;
+    --ion-color-light-contrast: #000000;
+    --ion-color-light-contrast-rgb: 0, 0, 0;
+    --ion-color-light-shade: #d7d8da;
+    --ion-color-light-tint: #f5f6f9;
+
+    /* Backgrounds */
+    --ion-background-color: #121212;
+    --ion-background-color-rgb: 18, 18, 18;
+
+    --ion-text-color: #ffffff;
+    --ion-text-color-rgb: 255, 255, 255;
+
+    --ion-item-background: #1e1e1e;
+    --ion-card-background: #1e1e1e;
+}
+
+/* SkullRender Typography */
+body {
+    font-family: 'Inter', 'Roboto', sans-serif;
+}

@@ -1,0 +1,39 @@
+/* Ionic Core */
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/display.css';
+@import '@ionic/angular/css/padding.css';
+@import '@ionic/angular/css/float-elements.css';
+@import '@ionic/angular/css/text-alignment.css';
+@import '@ionic/angular/css/text-transformation.css';
+@import '@ionic/angular/css/flex-utils.css';
+
+/* SkullRender Theme */
+@import 'theme/variables.scss';
+
+/* Application Styles */
+:root {
+    --ion-background-color: #121212 url('/skull_pattern.svg') no-repeat fixed center / cover;
+    --ion-background-color-rgb: 18, 18, 18;
+}
+
+/* Ensure content backgrounds are transparent to show the pattern */
+ion-content {
+    --background: transparent;
+}
+
+/* Add the overlay effect via a pseudo-element on the app root so it covers everything */
+ion-app::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(18, 18, 18, 0.95);
+    /* High opacity to keep it subtle */
+    z-index: -1;
+    pointer-events: none;
+}

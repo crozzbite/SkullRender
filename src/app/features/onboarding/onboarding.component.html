@@ -1,0 +1,51 @@
+﻿<ion-content [scrollY]="false" [fullscreen]="true" class="onboarding-bg">
+  <!-- Vertical Slides Container -->
+  <div class="slides-container" #slides (scroll)="onScroll($event)">
+    
+    <!-- Slide 1 -->
+    <div class="slide">
+      <div class="content">
+        <img src="/skull_logo_white.svg" alt="SkullRender Logo" class="main-logo" />
+        <p class="tagline">"Generamos tu idea desde los huesos."</p>
+        <div class="visual-element bone-structure"></div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide">
+      <div class="content">
+        <h2>Bones + Brain</h2>
+        <p class="subtitle">Rational Creativity</p>
+        <p class="description">
+          No creamos solo aplicaciones.<br>
+          Construimos <strong>identidad</strong>, <strong>estructura</strong> y <strong>esencia</strong>.
+        </p>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide">
+      <div class="content">
+        <h2>Tecnología con Esencia</h2>
+        <p class="description">
+          Desde el hueso hasta la personalidad final.
+        </p>
+        
+        <div class="actions">
+          <ion-button expand="block" color="primary" class="main-cta" (click)="goToHome()">
+            EXPLORAR
+          </ion-button>
+          <ion-button expand="block" fill="outline" color="light" class="secondary-cta" (click)="goToQuote()">
+            COTIZAR PROYECTO
+          </ion-button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  
+  <!-- Floating Navigation Arrow -->
+  <div class="nav-arrow" (click)="nextSlide()">
+    <ion-icon [name]="isLastSlide ? 'arrow-up-outline' : 'arrow-down-outline'"></ion-icon>
+  </div>
+</ion-content>
