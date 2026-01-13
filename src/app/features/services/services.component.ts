@@ -1,6 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IonContent, IonHeader, IonToolbar, IonTitle, IonList, IonItem, IonThumbnail, IonImg, IonLabel, IonText, IonIcon, IonButtons, IonButton, IonBackButton, ModalController } from '@ionic/angular/standalone';
+import { IonContent, IonHeader, IonToolbar, IonTitle, IonList, IonItem, IonThumbnail, IonImg, IonLabel, IonText, IonIcon, IonButtons, IonButton, IonBackButton, IonCard, ModalController } from '@ionic/angular/standalone';
 import { Router } from '@angular/router';
 import { DataService, ServiceItem } from '../../core/services/data.service';
 import { addIcons } from 'ionicons';
@@ -9,7 +9,7 @@ import { globeOutline, phonePortraitOutline, colorPaletteOutline, hardwareChipOu
 @Component({
   selector: 'app-service-detail-modal',
   standalone: true,
-  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonTitle, IonButtons, IonButton, IonIcon, IonText],
+  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonTitle, IonButtons, IonButton, IonIcon, IonText, IonList, IonItem, IonLabel],
   templateUrl: './service-detail-modal.component.html',
   styleUrls: ['./service-detail-modal.component.css']
 })
@@ -32,7 +32,7 @@ export class ServiceDetailModalComponent {
 @Component({
   selector: 'app-services',
   standalone: true,
-  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonTitle, IonButtons, IonBackButton, IonList, IonItem, IonThumbnail, IonImg, IonLabel, IonText, IonIcon],
+  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonTitle, IonButtons, IonBackButton, IonList, IonItem, IonThumbnail, IonImg, IonLabel, IonText, IonIcon, IonCard],
   templateUrl: './services.component.html',
   styleUrls: ['./services.component.css']
 })

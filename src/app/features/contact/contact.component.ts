@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonList, IonItem, IonIcon, IonLabel, IonNote, ToastController } from '@ionic/angular/standalone';
+import { IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonList, IonItem, IonIcon, IonLabel, IonNote, IonCard, IonCardContent, IonButton, ToastController } from '@ionic/angular/standalone';
 import { Clipboard } from '@capacitor/clipboard';
 import { addIcons } from 'ionicons';
 import { arrowBackOutline, copyOutline, logoWhatsapp, mailOutline, logoLinkedin, logoInstagram } from 'ionicons/icons';
@@ -8,7 +8,7 @@ import { arrowBackOutline, copyOutline, logoWhatsapp, mailOutline, logoLinkedin,
 @Component({
   selector: 'app-contact',
   standalone: true,
-  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonList, IonItem, IonIcon, IonLabel, IonNote],
+  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonList, IonItem, IonIcon, IonLabel, IonNote, IonCard, IonCardContent, IonButton],
   templateUrl: './contact.component.html',
   styleUrls: ['./contact.component.css']
 })

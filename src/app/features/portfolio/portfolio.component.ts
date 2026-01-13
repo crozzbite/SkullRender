@@ -1,6 +1,6 @@
 import { Component, inject, computed, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonSegment, IonSegmentButton, IonLabel, IonGrid, IonRow, IonCol, IonCard, IonImg, IonCardContent, IonCardTitle, IonCardSubtitle, IonIcon } from '@ionic/angular/standalone';
+import { IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonSegment, IonSegmentButton, IonLabel, IonIcon } from '@ionic/angular/standalone';
 import { DataService } from '../../core/services/data.service';
 import { addIcons } from 'ionicons';
 import { arrowBackOutline, pricetagsOutline } from 'ionicons/icons';
@@ -8,7 +8,7 @@ import { arrowBackOutline, pricetagsOutline } from 'ionicons/icons';
 @Component({
   selector: 'app-portfolio',
   standalone: true,
-  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonSegment, IonSegmentButton, IonLabel, IonGrid, IonRow, IonCol, IonCard, IonImg, IonCardContent, IonCardTitle, IonCardSubtitle, IonIcon],
+  imports: [CommonModule, IonContent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonSegment, IonSegmentButton, IonLabel, IonIcon],
   templateUrl: './portfolio.component.html',
   styleUrls: ['./portfolio.component.css']
 })
