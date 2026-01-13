@@ -8,11 +8,11 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="quote-bg">
-  <div class="form-container">
+  <div class="form-container animate-entry">
     
     <div class="header-text">
       <h2>Hablemos de tu idea</h2>
-      <p>CuÃ©ntanos los detalles esenciales para darte un estimado inicial.</p>
+      <p>Cuéntanos los detalles esenciales para darte un estimado inicial.</p>
     </div>
 
     <form [formGroup]="quoteForm" (ngSubmit)="submit()">
@@ -23,7 +23,7 @@
       </ion-item>
 
       <ion-item class="custom-input">
-        <ion-label position="stacked">Correo ElectrÃ³nico</ion-label>
+        <ion-label position="stacked">Correo Electrónico</ion-label>
         <ion-input formControlName="email" type="email" placeholder="ejemplo@correo.com"></ion-input>
       </ion-item>
 
@@ -31,10 +31,10 @@
         <ion-label position="stacked">Tipo de Proyecto</ion-label>
         <ion-select formControlName="type" placeholder="Selecciona uno">
           <ion-select-option value="Desarrollo Web">Desarrollo Web</ion-select-option>
-          <ion-select-option value="App MÃ³vil">App MÃ³vil</ion-select-option>
+          <ion-select-option value="App Móvil">App Móvil</ion-select-option>
           <ion-select-option value="Branding">Branding</ion-select-option>
-          <ion-select-option value="IntegraciÃ³n IA">IntegraciÃ³n IA</ion-select-option>
-          <ion-select-option value="ConsultorÃ­a">ConsultorÃ­a</ion-select-option>
+          <ion-select-option value="Integración IA">Integración IA</ion-select-option>
+          <ion-select-option value="Consultoría">Consultoría</ion-select-option>
           <ion-select-option value="Otro">Otro</ion-select-option>
         </ion-select>
       </ion-item>
@@ -45,7 +45,7 @@
           <ion-select-option value="< 50k">Menos de $50k</ion-select-option>
           <ion-select-option value="50k - 100k">$50k - $100k</ion-select-option>
           <ion-select-option value="100k - 200k">$100k - $200k</ion-select-option>
-          <ion-select-option value="> 200k">MÃ¡s de $200k</ion-select-option>
+          <ion-select-option value="> 200k">Más de $200k</ion-select-option>
         </ion-select>
       </ion-item>
 

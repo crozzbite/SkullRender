@@ -9,7 +9,7 @@
 
 <ion-content [fullscreen]="true" class="services-bg">
   <div class="services-list">
-    <ion-card *ngFor="let service of services$ | async" class="service-card" (click)="openDetail(service)">
+    <ion-card *ngFor="let service of services$ | async" class="service-card stagger-item" (click)="openDetail(service)">
       <div class="card-content">
         <div class="icon-col">
           <ion-icon [name]="service.icon"></ion-icon>

@@ -1,7 +1,7 @@
 ﻿<ion-content [fullscreen]="true" class="home-bg">
   <!-- Hero Section -->
   <div class="hero-section">
-    <div class="hero-content">
+    <div class="hero-content animate-entry">
       <img src="/skull_logo_white.svg" alt="SkullRender" class="hero-logo" />
       <p class="tagline">"Generamos tu idea desde los huesos."</p>
       <div class="status-badge">
@@ -12,22 +12,22 @@
 
   <!-- Quick Actions Grid -->
   <div class="grid-container">
-    <ion-card class="menu-card" (click)="navigateTo('/services')">
+    <ion-card class="menu-card stagger-item" (click)="navigateTo('/services')">
       <ion-icon name="layers-outline" class="card-icon"></ion-icon>
       <h3>Servicios</h3>
     </ion-card>
     
-    <ion-card class="menu-card" (click)="navigateTo('/portfolio')">
+    <ion-card class="menu-card stagger-item highlight-card" (click)="navigateTo('/portfolio')">
       <ion-icon name="images-outline" class="card-icon"></ion-icon>
       <h3>Portafolio</h3>
     </ion-card>
 
-    <ion-card class="menu-card highlight-card" (click)="navigateTo('/quote')">
+    <ion-card class="menu-card stagger-item" (click)="navigateTo('/quote')">
       <ion-icon name="document-text-outline" class="card-icon"></ion-icon>
       <h3>Cotizar</h3>
     </ion-card>
 
-    <ion-card class="menu-card" (click)="navigateTo('/contact')">
+    <ion-card class="menu-card stagger-item" (click)="navigateTo('/contact')">
       <ion-icon name="mail-outline" class="card-icon"></ion-icon>
       <h3>Contacto</h3>
     </ion-card>

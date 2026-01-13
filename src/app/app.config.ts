@@ -2,9 +2,8 @@ import { ApplicationConfig, provideZoneChangeDetection } from '@angular/core';
 import { provideRouter } from '@angular/router';
 
 import { routes } from './app.routes';
-import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
-
 import { provideIonicAngular } from '@ionic/angular/standalone';
+import { fadeAnimation } from './core/animations/nav.animation';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -12,7 +11,8 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes),
     // provideClientHydration(withEventReplay()),
     provideIonicAngular({
-      mode: 'ios'
+      mode: 'ios',
+      navAnimation: fadeAnimation
     })
   ]
 };
