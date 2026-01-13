@@ -1,0 +1,10 @@
+{
+    "version": 2,
+    "outputDirectory": "dist/skull-render/browser",
+    "rewrites": [
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
