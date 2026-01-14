@@ -40,12 +40,16 @@ export class QuoteComponent {
     });
   }
 
+  customAlertOptions = {
+    cssClass: 'custom-quote-alert'
+  };
+
   async submit() {
     if (this.quoteForm.valid) {
       await this.leadService.saveLead(this.quoteForm.value);
       
       const toast = await this.toastCtrl.create({
-        message: '¡Solicitud enviada! Nos pondremos en contacto pronto.',
+        message: '¡Solicitud enviada con éxito! Nos pondremos en contacto pronto.',
         duration: 3000,
         color: 'success',
         position: 'bottom'
@@ -53,7 +57,7 @@ export class QuoteComponent {
       await toast.present();
       
       this.quoteForm.reset();
-      setTimeout(() => this.router.navigate(['/home']), 1000);
+      setTimeout(() => this.router.navigate(['/home']), 1000); 
     }
   }
 }

@@ -29,7 +29,7 @@
 
       <ion-item class="custom-input">
         <ion-label position="stacked">Tipo de Proyecto</ion-label>
-        <ion-select formControlName="type" placeholder="Selecciona uno">
+        <ion-select formControlName="type" placeholder="Selecciona uno" [interfaceOptions]="customAlertOptions">
           <ion-select-option value="Desarrollo Web">Desarrollo Web</ion-select-option>
           <ion-select-option value="App Móvil">App Móvil</ion-select-option>
           <ion-select-option value="Branding">Branding</ion-select-option>
@@ -41,7 +41,7 @@
 
       <ion-item class="custom-input">
         <ion-label position="stacked">Presupuesto Estimado (MXN)</ion-label>
-        <ion-select formControlName="budget" placeholder="Rango aproximado">
+        <ion-select formControlName="budget" placeholder="Rango aproximado" [interfaceOptions]="customAlertOptions">
           <ion-select-option value="< 50k">Menos de $50k</ion-select-option>
           <ion-select-option value="50k - 100k">$50k - $100k</ion-select-option>
           <ion-select-option value="100k - 200k">$100k - $200k</ion-select-option>

@@ -70,3 +70,19 @@ ion-app::before {
 .contact-card {
     @extend .animate-entry;
 }
+
+/* Custom Alert for Quote Form */
+.custom-quote-alert {
+    --background: #ffffff;
+
+    .alert-radio-label {
+        color: #000000 !important;
+        /* Unselected text black */
+    }
+
+    button[aria-checked="true"] .alert-radio-label {
+        color: var(--ion-color-primary) !important;
+        /* Selected text primary color */
+        font-weight: bold;
+    }
+}
