@@ -15,5 +15,13 @@ const envConfigFile = `export const environment = {
 `;
 
 console.log('Generating environment.ts file...');
+
+// Ensure the directory exists
+const targetDir = path.dirname(targetPath);
+if (!fs.existsSync(targetDir)) {
+  fs.mkdirSync(targetDir, { recursive: true });
+  console.log(`Created directory: ${targetDir}`);
+}
+
 fs.writeFileSync(targetPath, envConfigFile);
 console.log(`Environment file generated correctly at ${targetPath}`);
