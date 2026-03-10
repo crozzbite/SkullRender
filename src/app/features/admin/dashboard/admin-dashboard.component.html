@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar color="dark">
+    <ion-title>SKULL ARCHITECT</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="logout()">
+        <ion-icon name="log-out-outline" slot="icon-only"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content color="light">
+  @defer (on viewport) {
+    <div class="dashboard-container">
+      <h1>Welcome, {{ authService.currentUser()?.name }}</h1>
+      <p>System Status: <span class="status-ok">OPERATIONAL</span></p>
+      
+      <!-- Placeholder for future stats -->
+      <div class="stats-grid">
+        <div class="stat-card">Projects: 12</div>
+        <div class="stat-card">Leads: 148</div>
+      </div>
+    </div>
+  } @placeholder {
+    <div class="ion-padding text-center">
+      <p>Loading Dashboard...</p>
+    </div>
+  }
+</ion-content>

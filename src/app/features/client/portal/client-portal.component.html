@@ -1,0 +1,27 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>My Workspace</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="logout()">
+        <ion-icon name="log-out-outline" slot="icon-only"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  @defer (on viewport) {
+    <div class="portal-container">
+      <h2>Hello, {{ authService.currentUser()?.name }}</h2>
+      <p>Your creative assets live here.</p>
+      
+      <div class="empty-state">
+        <p>No active projects yet. Starting a chat...</p>
+      </div>
+    </div>
+  } @placeholder {
+     <div class="ion-padding text-center">
+      <p>Loading Workspace...</p>
+    </div>
+  }
+</ion-content>

@@ -1,0 +1,19 @@
+.portal-container {
+    max-width: 800px;
+    margin: 0 auto;
+
+    h2 {
+        font-weight: 300;
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .empty-state {
+        margin-top: 3rem;
+        padding: 3rem;
+        border: 1px dashed #ccc;
+        border-radius: 12px;
+        text-align: center;
+        color: #666;
+    }
+}
