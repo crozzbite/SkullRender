@@ -43,3 +43,11 @@ Thumbs.db
 
 # Environment Files
 src/environments/environment.ts
+
+# Secrets (NEVER commit)
+.env
+.env.*
+service-account.json
+
+# Cursor IDE
+.cursor/
