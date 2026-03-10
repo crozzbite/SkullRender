@@ -1,0 +1,88 @@
+<!-- Background Wrapper -->
+<ion-content [fullscreen]="true">
+  <div class="login-wrapper">
+    
+    <div class="login-container glass-panel">
+      <!-- Header -->
+      <div class="brand-section">
+        <img src="assets/skull_logo_white.svg" alt="SkullRender" class="skull-logo clickable" routerLink="/onboarding" />
+        <h1 class="brand-title">SKULL <span class="text-red">RENDER</span></h1>
+        <p class="brand-subtitle">ACCESS PORTAL</p>
+      </div>
+
+      <!-- Actions -->
+      <div class="actions">
+        <!-- GOOGLE LOGIN BUTTON -->
+        <button class="google-btn" (click)="login('client')" [disabled]="isLoading()">
+          <div class="icon-wrapper">
+             <ion-icon name="logo-google"></ion-icon>
+          </div>
+          <span class="btn-text">
+            @if (isLoading()) {
+              Connecting...
+            } @else {
+              Continue with Google
+            }
+          </span>
+        </button>
+
+        <!-- REGISTRATION FORM -->
+        <div class="divider">
+          <span>OR REGISTER</span>
+        </div>
+
+        <form [formGroup]="registerForm" (ngSubmit)="onRegister()" class="register-form">
+      <div class="form-group">
+        <input 
+          type="text" 
+          formControlName="fullName" 
+          placeholder="Full Name" 
+          class="dark-input"
+          [class.invalid]="registerForm.get('fullName')?.invalid && registerForm.get('fullName')?.touched"
+        >
+      </div>
+
+      <div class="form-group">
+        <input 
+          type="email" 
+          formControlName="email" 
+          placeholder="Email Address" 
+          class="dark-input"
+          [class.invalid]="registerForm.get('email')?.invalid && registerForm.get('email')?.touched"
+        >
+      </div>
+
+      <div class="form-group">
+        <input 
+          type="password" 
+          formControlName="password" 
+          placeholder="Password" 
+          class="dark-input"
+          [class.invalid]="registerForm.get('password')?.invalid && registerForm.get('password')?.touched"
+        >
+      </div>
+
+      <ion-button expand="block" type="submit" color="danger" class="submit-btn" [disabled]="isLoading()">
+        <ion-spinner *ngIf="isLoading()" name="crescent"></ion-spinner>
+        <span *ngIf="!isLoading()">CREATE ACCOUNT</span>
+      </ion-button>
+    </form>
+
+        <!-- DEV ONLY: Architect Bypass -->
+         <div class="dev-divider">
+           <span>DEV ACCESS</span>
+         </div>
+
+        <button class="architect-link" (click)="login('architect')">
+          [ Enter as Architect ]
+        </button>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <p>Protected by Identity Core™</p>
+      </div>
+    </div>
+
+  </div>
+</ion-content>
